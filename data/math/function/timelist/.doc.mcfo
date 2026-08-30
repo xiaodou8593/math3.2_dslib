@@ -1,0 +1,7 @@
+#math:timelist/doc.mcfo
+
+# timelist临时对象
+_this:{
+	timer:<timelist_timer,int>,
+	tasks:[storage math:io timelist,ListVoid]
+}

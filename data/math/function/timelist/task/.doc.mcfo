@@ -1,0 +1,10 @@
+#math:timelist/task/doc.mcfo
+
+# task临时对象
+_this:{
+	trigger_time:<trigger_time,int>,
+	run_command:[storage math:io run_command,String],
+	as:[storage math:io run_uuid,Int],
+	at:[storage math:io run_pos,ListVoid],
+	data:[storage math:io run_data,Compound]
+}
