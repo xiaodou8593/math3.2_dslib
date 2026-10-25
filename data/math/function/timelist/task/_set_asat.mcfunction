@@ -1,4 +1,4 @@
-#math:timelist/task/_set_at
+#math:timelist/task/_set_asat
 # 设置任务执行者为执行实体
 # 设置任务执行坐标为执行实体坐标
 # 传入实体为执行者

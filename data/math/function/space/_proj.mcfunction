@@ -1,4 +1,4 @@
-#math:space/_temp
+#math:space/_proj
 execute unless data storage math:io input.step run data modify storage math:io input.step set value [1,1,1]
 execute store result score space_startx int run data get storage math:io input.start[0]
 execute store result score space_starty int run data get storage math:io input.start[1]

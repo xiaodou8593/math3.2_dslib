@@ -1,4 +1,4 @@
-#math:set/list_to/_new_key
+#math:set/list_to/new_key
 # 仅插入值和解析后的键
 # 输入键macro storage math:io {key}，键storage math:io key，值storage math:io input
 

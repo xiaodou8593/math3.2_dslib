@@ -1,4 +1,4 @@
-#math:shuffle/loop
+#math:list/shuffle/loop
 
 # 迭代到当前索引
 scoreboard players remove ssloop int 1
